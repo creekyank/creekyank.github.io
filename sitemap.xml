@@ -1,11 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://creekyank.github.io/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://creekyank.github.io/bilingual-invoice-studio/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://creekyank.github.io/messy-csv-excel-cleaner/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://creekyank.github.io/json-csv-sql-offline-studio/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://creekyank.github.io/ecommerce-profit-margin-calculator/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://creekyank.github.io/image-compress-resize-offline/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://creekyank.github.io/markdown-resume-pdf-offline/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://creekyank.github.io/regex-cron-jwt-dev-toolbox/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://creekyank.github.io/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/bilingual-invoice-studio/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/messy-csv-excel-cleaner/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/qr-code-generator-offline/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/image-to-pdf-offline/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/image-compress-resize-offline/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/json-csv-sql-offline-studio/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/base64-file-encoder-offline/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/yaml-json-toml-converter-offline/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/unix-timestamp-timezone-offline/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/regex-cron-jwt-dev-toolbox/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/sql-xml-html-formatter-offline/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/diff-checker-offline/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/password-hash-generator-offline/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/css-gradient-shadow-glass-offline/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/color-palette-contrast-offline/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/markdown-resume-pdf-offline/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/offline-pomodoro-kanban-board/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/ecommerce-profit-margin-calculator/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/freelance-rate-pricing-calculator/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/freelancer-billable-time-tracker/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/word-counter-case-converter-offline/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://creekyank.github.io/utm-link-builder-offline/</loc><lastmod>2026-12-07</lastmod></url>
 </urlset>
